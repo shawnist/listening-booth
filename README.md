@@ -4,19 +4,23 @@
 
 Listening Booth lets you press a virtual record from your LUNA session or an audio file. The cutter turns your mix into the shape of a vinyl groove. Drop the needle and the simulated stylus traces that groove as the platter spins. Its motion produces the sound you hear.
 
-**Master for the cut.** Press your mix clean or choose Studio Tape, 1960s Tube, or 1970s Tape. The mastering presets use UAD plug-ins to shape the mix before it reaches the cutter. Some presets require licensed plug-ins.
+**Master for the cut.** Press your mix clean or choose a UAD mastering chain: Studio Tape, 1960s Tube, or 1970s Tape. Each chain shows the plug-ins it uses, such as the Ampex ATR-102, Pultec EQP-1A, and Fairchild 670, with controls for drive, EQ, and compression. Choose a 7″ single, 12″ LP, or 12″ maxi, then set the cut level and mono bass before you press.
 
-![Press a record dialog showing mastering presets, record formats, and cut level](listening-booth-press-dialog.png)
+![Press a record dialog showing the 1960s Tube chain with Ampex ATR-102, Pultec EQP-1A, and Fairchild 670 controls, record formats, cut level, and mono bass](listening-booth-press-dialog.png)
 
-**Hear what changed.** Switch between **Vinyl** and **Raw** at the same point in the song. Listen to the original mix, then hear what the mastering, cut, and playback do to that same passage.
+**Play it like a deck.** The console runs along the bottom of the window: Start, Stop, and Lift keys; 33, 45, and 78 rpm; 7″, 10″, and 12″ record sizes; pitch; and volume. You hear the deck's mechanism as well as the record, including the start lever, the speed change, and the needle drop. Switch between **Vinyl** and **Raw** at the same point in the song to compare the pressing with your original mix.
 
-![Record playing with the Vinyl and Raw controls visible above the deck](listening-booth-vinyl-raw.png)
+![Record playing with the console of transport keys, speed, size, pitch, Vinyl and Raw, output meter, and volume](listening-booth-vinyl-raw.png)
 
-**Look under the platter.** Tracking force and anti-skate affect how the stylus follows the groove. Turn on **X-Ray** to watch the idler drive, cam, and tonearm linkages work as you operate the deck.
+**Set up the record and the arm.** Open **Setup** to adjust record wear, off-centre, and warp. You can also choose the cartridge and its conical or elliptical stylus, and set tracking force, anti-skate, and cable load. Each setting changes how the stylus follows the groove and what you hear.
 
-![X-Ray view revealing the drive and linkages beneath the platter](listening-booth-x-ray.png)
+![Setup tray with record wear, off-centre, and warp, cartridge and stylus choice, and tracking, anti-skate, and cable load](listening-booth-setup.png)
 
-![Close-up of the stylus at the record groove and the illuminated strobe](listening-booth-stylus.png)
+**Look under the platter.** Choose the Seated, Top, or Stylus view. Turn on **X-ray** to watch the idler drive, cam, and tonearm linkages work as you operate the deck.
+
+![X-ray view revealing the drive and linkages beneath the platter](listening-booth-x-ray.png)
+
+![Stylus view of the tonearm and headshell over the record, with the illuminated strobe](listening-booth-stylus.png)
 
 ## Install
 
