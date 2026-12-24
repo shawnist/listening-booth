@@ -4,6 +4,8 @@
 
 Press a virtual record from your LUNA session or an audio file. The cutter turns your mix into the shape of a vinyl groove. Drop the needle and the simulated stylus traces that groove as the platter spins. Its motion produces the sound you hear.
 
+[![Watch the Listening Booth film (40 seconds)](listening-booth-film.jpg)](https://youtu.be/rzIOUROmGgA)
+
 **Master for the cut.** Press your mix clean or choose a UAD mastering chain: Studio Tape, 1960s Tube, or 1970s Tape. Each chain shows the plug-ins it uses, such as the Ampex ATR-102, Pultec EQP-1A, and Fairchild 670, with controls for drive, EQ, and compression. Choose a 7″ single, 12″ LP, or 12″ maxi, then set the cut level and mono bass before you press.
 
 ![Press a record dialog showing the 1960s Tube chain with Ampex ATR-102, Pultec EQP-1A, and Fairchild 670 controls, record formats, cut level, and mono bass](listening-booth-press-dialog.png)
